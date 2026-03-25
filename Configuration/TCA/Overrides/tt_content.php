@@ -79,7 +79,6 @@ $tempColumnsPaginatedprocessors = array(
         'label' => 'LLL:EXT:paginatedprocessors/Resources/Private/Language/locallang_tca.xlf:tx_paginatedprocessors_anchorid',
         'config' => [
             'type' => 'group',
-            'internal_type' => 'db',
             'allowed' => 'tt_content',
             'default' => 0,
             'size' => 1,
