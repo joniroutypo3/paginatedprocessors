@@ -11,8 +11,8 @@ $tempColumnsPaginatedprocessors = array(
             'renderType' => 'checkboxToggle',
             'items' => [
                 [
-                    0 => '',
-                    1 => '',
+                    'label' => '',
+                    'value' => '',
                 ]
             ],
             'behaviour' => [
@@ -65,8 +65,8 @@ $tempColumnsPaginatedprocessors = array(
             'default' => 0,
             'items' => [
                 [
-                    0 => '',
-                    1 => '',
+                    'label' => '',
+                    'value' => '',
                 ]
             ],
             'behaviour' => [
